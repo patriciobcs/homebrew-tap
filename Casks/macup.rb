@@ -1,6 +1,6 @@
 cask "macup" do
-  version "1.1.1"
-  sha256 "929716359913483c681454feb7eaf5cc717eef4a200ce5dfd16e460f53d4a2eb"
+  version "1.2.0"
+  sha256 "9a7e8028a1e9e9047c2a8a313aed1a111d421d0d20c1210a0c1e7d182db4eb55"
 
   url "https://github.com/patriciobcs/macup/releases/download/v#{version}/MacUp.dmg"
   name "MacUp"
